@@ -1,0 +1,1 @@
+# classic-mail-updates
